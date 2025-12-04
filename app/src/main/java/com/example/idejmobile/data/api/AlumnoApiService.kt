@@ -25,4 +25,7 @@ interface AlumnoApiService {
 
     @DELETE("alumnos/{id}")
     suspend fun delete(@Path("id") id: Int): Response<Unit>
+
+    @GET("alumnos/buscar/{matricula}")
+    suspend fun buscarPorMatricula(@Path("matricula") matricula: String): Response<Alumno?>
 }

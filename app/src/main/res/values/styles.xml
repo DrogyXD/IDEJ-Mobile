@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="IDEJSearchView" parent="Widget.AppCompat.SearchView">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">@color/idej_gray_300</item>
+        <item name="android:searchIcon">@drawable/ic_search_white_24</item>
+        <item name="android:closeIcon">@drawable/ic_close_white_24</item>
+    </style>
+</resources>

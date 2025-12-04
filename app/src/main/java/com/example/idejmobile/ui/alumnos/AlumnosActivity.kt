@@ -5,7 +5,9 @@ import android.os.Bundle
 import android.view.View
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.widget.addTextChangedListener
 import androidx.recyclerview.widget.LinearLayoutManager
+import com.example.idejmobile.R
 import com.example.idejmobile.data.api.AlumnoApiService
 import com.example.idejmobile.data.api.ApiClient
 import com.example.idejmobile.data.model.Alumno
@@ -41,6 +43,7 @@ class AlumnosActivity : AppCompatActivity() {
         }
 
         cargarAlumnos()
+        activarBuscador()
     }
 
     override fun onResume() {
@@ -68,6 +71,55 @@ class AlumnosActivity : AppCompatActivity() {
                         "Error al cargar alumnos (${response.code()})",
                         Toast.LENGTH_LONG
                     ).show()
+                }
+            }
+        }
+    }
+
+    private fun activarBuscador() {
+
+        // Escucha cuando el usuario escribe en el Material SearchBar
+        binding.searchAlumnos.addTextChangedListener { editable ->
+
+            val texto = editable?.toString()?.trim() ?: ""
+
+            if (texto.isNotEmpty()) {
+                buscarAlumno(texto)
+            } else {
+                cargarAlumnos()  // Mostrar lista completa cuando borra texto
+            }
+        }
+    }
+
+    private fun buscarAlumno(matricula: String) {
+
+        CoroutineScope(Dispatchers.IO).launch {
+
+            try {
+                val res = api.buscarPorMatricula(matricula)
+
+                runOnUiThread {
+                    if (res.isSuccessful) {
+                        val alumno = res.body()
+
+                        if (alumno != null) {
+                            adapter.actualizarLista(listOf(alumno))
+                        } else {
+                            Toast.makeText(
+                                this@AlumnosActivity,
+                                "No se encontró alumno con matrícula $matricula",
+                                Toast.LENGTH_SHORT
+                            ).show()
+
+                            adapter.actualizarLista(listOf())
+                        }
+                    }
+                }
+
+            } catch (e: Exception) {
+                e.printStackTrace()
+                runOnUiThread {
+                    Toast.makeText(this@AlumnosActivity, "Error en la búsqueda", Toast.LENGTH_SHORT).show()
                 }
             }
         }

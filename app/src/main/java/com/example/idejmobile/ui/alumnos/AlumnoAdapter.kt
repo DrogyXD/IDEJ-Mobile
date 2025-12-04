@@ -41,4 +41,9 @@ class AlumnoAdapter(
         lista = newList
         notifyDataSetChanged()
     }
+
+    fun actualizarLista(nuevaLista: List<Alumno>) {
+        lista = nuevaLista
+        notifyDataSetChanged()
+    }
 }
