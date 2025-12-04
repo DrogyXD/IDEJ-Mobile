@@ -1,56 +1,56 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.CAMERA" />
-    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+
+    <uses-feature
+        android:name="android.hardware.camera.any"
+        android:required="false" />
 
     <application
-        android:usesCleartextTraffic="true"
-        android:label="IDEJMobile"
+        android:forceDarkAllowed="false"
         android:icon="@mipmap/ic_launcher"
+        android:label="IDEJMobile"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:theme="@style/Theme.IDEJMobile"
-        android:forceDarkAllowed="false">
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".ui.reportes.AdeudosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.reportes.PagosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.reportes.CargosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.reportes.ReportesActivity"
+            android:exported="false" />
         <activity
             android:name=".ui.sensor.ProximitySensorActivity"
             android:exported="false" />
-
         <activity
             android:name=".ui.camara.CameraActivity"
-            android:exported="false" />
-
-
-        <!-- MAIN ACTIVITY -->
+            android:exported="false" /> <!-- MAIN ACTIVITY -->
         <activity
-            android:name="com.example.idejmobile.MainActivity"
+            android:name=".MainActivity"
             android:exported="true">
-
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
+
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-
-        </activity>
-
-        <!-- LOGIN -->
-        <activity android:name="com.example.idejmobile.ui.login.LoginActivity" />
-        <!--home-->
+        </activity> <!-- LOGIN -->
+        <activity android:name=".ui.login.LoginActivity" /> <!-- home -->
         <activity android:name=".ui.home.HomeActivity" />
         <activity android:name=".ui.alumnos.AlumnosActivity" />
         <activity android:name=".ui.biometric.BiometricActivity" />
-        <activity android:name=".ui.notifications.NotificationsActivity" />
-
-
-        <!--alumno crud -->
+        <activity android:name=".ui.notifications.NotificationsActivity" /> <!-- alumno crud -->
         <activity android:name=".ui.alumnos.AlumnoCreateActivity" />
         <activity android:name=".ui.alumnos.AlumnoEditActivity" />
-        <activity android:name=".ui.alumnos.AlumnoListActivity"/>
-
-
-
-
+        <activity android:name=".ui.alumnos.AlumnoListActivity" />
     </application>
 
 </manifest>

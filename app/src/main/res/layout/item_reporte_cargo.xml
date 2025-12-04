@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="14dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/tvAlumnoCargo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Alumno"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:textColor="#101F6E" />
+
+    <TextView
+        android:id="@+id/tvProgramaCargo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Programa"
+        android:textSize="14sp"
+        android:textColor="#444" />
+
+    <TextView
+        android:id="@+id/tvGrupoCargo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Grupo"
+        android:textSize="14sp"
+        android:textColor="#444" />
+
+    <TextView
+        android:id="@+id/tvMontoCargo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$0.00"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#028A0F"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/tvFechaCargo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2025-01-01"
+        android:textSize="13sp"
+        android:textColor="#777" />
+
+</LinearLayout>

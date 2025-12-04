@@ -15,6 +15,11 @@
                 android:icon="@drawable/ic_users" />
 
             <item
+                android:id="@+id/nav_reportes"
+                android:title="Reportes"
+                android:icon="@drawable/ic_reportes_24" />
+
+            <item
                 android:id="@+id/nav_camera"
                 android:title="Cámara"
                 android:icon="@drawable/ic_camera" />

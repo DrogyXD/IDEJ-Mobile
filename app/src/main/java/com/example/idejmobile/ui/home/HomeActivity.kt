@@ -21,6 +21,7 @@ import com.example.idejmobile.ui.login.LoginActivity
 import com.example.idejmobile.ui.sensor.ProximitySensorActivity
 import com.google.android.material.navigation.NavigationView
 import android.widget.TextView
+import com.example.idejmobile.ui.reportes.ReportesActivity
 
 
 class HomeActivity : AppCompatActivity() {
@@ -100,6 +101,10 @@ class HomeActivity : AppCompatActivity() {
 
                 R.id.nav_alumnos -> {
                     startActivity(Intent(this, AlumnosActivity::class.java))
+                }
+
+                R.id.nav_reportes -> {
+                    startActivity(Intent(this, ReportesActivity::class.java))
                 }
 
                 R.id.nav_camera -> {

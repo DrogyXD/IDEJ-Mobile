@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F6FA"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- TÍTULO -->
+    <TextView
+        android:id="@+id/tvTituloCargos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cargos por alumno"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#101F6E"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- BUSCADOR -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/searchContainerCargos"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="16dp"
+        app:startIconDrawable="@drawable/ic_search_white_24"
+        app:startIconTint="@color/white"
+        app:endIconMode="clear_text"
+        app:endIconTint="@color/white"
+        app:boxBackgroundMode="filled"
+        app:boxBackgroundColor="@color/idej_blue_primary"
+        app:boxStrokeColor="@android:color/transparent"
+        app:boxStrokeWidth="0dp"
+        app:hintTextColor="@color/idej_gray_300">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/searchCargo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:textColor="@color/white"
+            android:textColorHint="@color/idej_gray_300"
+            android:hint="Buscar matrícula..."
+            android:background="@android:color/transparent"
+            android:paddingStart="16dp"
+            android:paddingEnd="8dp"
+            android:gravity="center_vertical"
+            android:inputType="text" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- LISTA DE CARGOS -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvCargos"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingBottom="12dp"
+        android:clipToPadding="false" />
+
+
+</LinearLayout>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@android:color/white"
+    android:layout_margin="8dp"
+    android:elevation="4dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <!-- Nombre del alumno -->
+    <TextView
+        android:id="@+id/tvAlumno"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Alumno"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#101F6E" />
+
+    <!-- Programa y grupo -->
+    <TextView
+        android:id="@+id/tvPrograma"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Programa"
+        android:textSize="14sp"
+        android:textColor="#555"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tvGrupo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Grupo"
+        android:textSize="14sp"
+        android:textColor="#555" />
+
+    <!-- Monto -->
+    <TextView
+        android:id="@+id/tvMonto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="$0.00"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#0A7D00"
+        android:layout_marginTop="6dp"/>
+
+    <!-- Fecha -->
+    <TextView
+        android:id="@+id/tvFecha"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2025-01-01"
+        android:textSize="13sp"
+        android:textColor="#777"
+        android:layout_marginTop="4dp"/>
+</LinearLayout>
