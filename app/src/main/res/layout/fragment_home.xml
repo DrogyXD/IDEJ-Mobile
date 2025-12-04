@@ -1,0 +1,51 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/idej_blue_soft">
+
+    <TextView
+        android:id="@+id/tituloHome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sistema IDEJ - Panel Principal"
+        android:textColor="@color/idej_blue_primary"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:paddingBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/subtituloHome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido al módulo móvil de gestión académica."
+        android:textColor="@color/idej_gray_800"
+        android:textSize="16sp"
+        android:paddingBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/textoDescripcion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Desde esta aplicación podrás consultar y administrar información clave de alumnos del Instituto de Altos Estudios Jurídicos."
+        android:textColor="@color/idej_gray_800"
+        android:textSize="15sp"
+        android:paddingBottom="25dp"/>
+
+    <TextView
+        android:id="@+id/textoIndicaciones"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Usa el menú lateral para navegar entre los módulos disponibles:"
+        android:textColor="@color/idej_blue_primary"
+        android:textSize="16sp"
+        android:paddingBottom="10dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="- Alumnos\n- Crear nuevos registros\n- Editar y actualizar\n- Eliminar alumnos"
+        android:textColor="@color/idej_gray_800"
+        android:textSize="15sp"/>
+</LinearLayout>

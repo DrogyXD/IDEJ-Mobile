@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+        <!-- Brand IDEJ -->
+        <color name="idej_blue_primary">#0E1C4B</color>
+        <color name="idej_blue_secondary">#101F6E</color>
+        <color name="idej_blue_light">#203A8C</color>
+        <color name="idej_blue_soft">#E4E7F5</color>
+
+        <!-- Acentos institucionales -->
+        <color name="idej_accent_gold">#C9A13F</color>
+        <color name="idej_accent_gold_light">#E9D79A</color>
+        <color name="idej_accent_gold_dark">#8F7024</color>
+
+        <!-- Neutrales -->
+        <color name="idej_gray_100">#F5F5F5</color>
+        <color name="idej_gray_200">#EEEEEE</color>
+        <color name="idej_gray_300">#E0E0E0</color>
+        <color name="idej_gray_400">#BDBDBD</color>
+        <color name="idej_gray_600">#757575</color>
+        <color name="idej_gray_800">#424242</color>
+        <color name="idej_gray_900">#212121</color>
+
+        <!-- Dark Mode -->
+        <color name="idej_dark_bg">#0A0F25</color>
+        <color name="idej_dark_card">#141B33</color>
+        <color name="idej_dark_border">#1F2A4D</color>
+        <color name="idej_dark_text">#DDE3FF</color>
+        <color name="idej_dark_accent">#C9A13F</color>
+
+        <!-- Utilidad -->
+        <color name="idej_success">#4CAF50</color>
+        <color name="idej_info">#2196F3</color>
+        <color name="idej_warning">#FFC107</color>
+        <color name="idej_error">#F44336</color>
+
+
+    <color name="nav_text_normal">#FFFFFF</color>
+    <color name="nav_text_selected">#FFFFFF</color>
+
+
+</resources>

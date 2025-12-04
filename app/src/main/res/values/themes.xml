@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 🌞 Tema principal IDEJ (Modo claro obligado) -->
+    <style name="Theme.IDEJMobile" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Colores institucionales -->
+        <item name="colorPrimary">@color/idej_blue_primary</item>
+        <item name="colorPrimaryContainer">@color/idej_blue_soft</item>
+        <item name="colorSecondary">@color/idej_accent_gold</item>
+        <item name="colorSecondaryContainer">@color/idej_accent_gold_light</item>
+
+        <!-- Fondo general -->
+        <item name="android:colorBackground">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+
+        <!-- 🔥 FIX DEFINITIVO: textos oscuros SIEMPRE -->
+        <item name="android:textColorPrimary">@color/idej_gray_900</item>
+        <item name="android:textColorSecondary">@color/idej_gray_800</item>
+        <item name="android:textColorHint">@color/idej_gray_600</item>
+        <item name="android:textColor">@color/idej_gray_900</item>
+
+        <!-- Labels de Material -->
+        <item name="textInputStyle">@style/IDEJTextInputStyle</item>
+
+        <!-- Botones -->
+        <item name="materialButtonStyle">@style/IDEJButtonStyle</item>
+
+        <!-- Quitar dark mode automático -->
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+
+</resources>
